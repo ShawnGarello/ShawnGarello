@@ -1,7 +1,7 @@
 
 # Hi, I'm Shawn 👋
 
-**Computer Science @ UC Irvine**
+**3rd Year Computer Science @ UC Irvine**
 
 I'm currently building [Stemry](https://stemry.com), a gamified AI-powered learning platform for college STEM students.
 
